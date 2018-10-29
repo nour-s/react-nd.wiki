@@ -1,8 +1,8 @@
 To clone:
-git config --global user.name "nour-s"
-cat > .gitignore
+git config user.name "nour-s"
+wget https://raw.githubusercontent.com/nour-s/react-nd/lesson7/exercise-managingstatee/.gitignore
 git add .
 git remote add origin https://github.com/nour-s/react-nd.git
-git remote -v
 git checkout -b lesson8/exercise1
-git commit -m "first ini^C
+git commit -m "Initial given code"
+git push -f --set-upstream origin lesson8/exercise1
